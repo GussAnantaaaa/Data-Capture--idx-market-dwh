@@ -1,0 +1,7 @@
+curl_cffi
+yfinance
+duckdb
+pandas
+streamlit
+plotly
+apscheduler

@@ -1,0 +1,10 @@
+# Environment & cache
+venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# Database & hasil ekspor (dibuat ulang oleh program)
+data/*.duckdb
+data/*.duckdb.wal
+data/exports/
